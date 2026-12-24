@@ -1,0 +1,146 @@
+{
+ "4|2": {
+  "n_items": 200,
+  "T": 1,
+  "H_bits": 1,
+  "aligned_width": 4,
+  "embedded_width": 5,
+  "all_readers_lean_bits": 1
+ },
+ "4|4": {
+  "n_items": 200,
+  "T": 0,
+  "H_bits": 0,
+  "aligned_width": 4,
+  "embedded_width": 4,
+  "all_readers_lean_bits": 0
+ },
+ "4|8": {
+  "n_items": 200,
+  "T": 0,
+  "H_bits": 0,
+  "aligned_width": 4,
+  "embedded_width": 4,
+  "all_readers_lean_bits": 0
+ },
+ "8|2": {
+  "n_items": 200,
+  "T": 3,
+  "H_bits": 3,
+  "aligned_width": 4,
+  "embedded_width": 7,
+  "all_readers_lean_bits": 3
+ },
+ "8|4": {
+  "n_items": 200,
+  "T": 1,
+  "H_bits": 1,
+  "aligned_width": 4,
+  "embedded_width": 5,
+  "all_readers_lean_bits": 1
+ },
+ "8|8": {
+  "n_items": 200,
+  "T": 0,
+  "H_bits": 0,
+  "aligned_width": 4,
+  "embedded_width": 4,
+  "all_readers_lean_bits": 0
+ },
+ "12|2": {
+  "n_items": 200,
+  "T": 5,
+  "H_bits": 5,
+  "aligned_width": 4,
+  "embedded_width": 9,
+  "all_readers_lean_bits": 5
+ },
+ "12|4": {
+  "n_items": 200,
+  "T": 2,
+  "H_bits": 2,
+  "aligned_width": 4,
+  "embedded_width": 6,
+  "all_readers_lean_bits": 2
+ },
+ "12|8": {
+  "n_items": 200,
+  "T": 1,
+  "H_bits": 1,
+  "aligned_width": 4,
+  "embedded_width": 5,
+  "all_readers_lean_bits": 1
+ },
+ "16|2": {
+  "n_items": 200,
+  "T": 7,
+  "H_bits": 7,
+  "aligned_width": 4,
+  "embedded_width": 11,
+  "all_readers_lean_bits": 7
+ },
+ "16|4": {
+  "n_items": 200,
+  "T": 3,
+  "H_bits": 3,
+  "aligned_width": 4,
+  "embedded_width": 7,
+  "all_readers_lean_bits": 3
+ },
+ "16|8": {
+  "n_items": 200,
+  "T": 1,
+  "H_bits": 1,
+  "aligned_width": 4,
+  "embedded_width": 5,
+  "all_readers_lean_bits": 1
+ },
+ "24|2": {
+  "n_items": 200,
+  "T": 11,
+  "H_bits": 11,
+  "aligned_width": 4,
+  "embedded_width": 15,
+  "all_readers_lean_bits": 11
+ },
+ "24|4": {
+  "n_items": 200,
+  "T": 5,
+  "H_bits": 5,
+  "aligned_width": 4,
+  "embedded_width": 9,
+  "all_readers_lean_bits": 5
+ },
+ "24|8": {
+  "n_items": 200,
+  "T": 2,
+  "H_bits": 2,
+  "aligned_width": 4,
+  "embedded_width": 6,
+  "all_readers_lean_bits": 2
+ },
+ "32|2": {
+  "n_items": 200,
+  "T": 15,
+  "H_bits": 15,
+  "aligned_width": 4,
+  "embedded_width": 19,
+  "all_readers_lean_bits": 15
+ },
+ "32|4": {
+  "n_items": 200,
+  "T": 7,
+  "H_bits": 7,
+  "aligned_width": 4,
+  "embedded_width": 11,
+  "all_readers_lean_bits": 7
+ },
+ "32|8": {
+  "n_items": 200,
+  "T": 3,
+  "H_bits": 3,
+  "aligned_width": 4,
+  "embedded_width": 7,
+  "all_readers_lean_bits": 3
+ }
+}

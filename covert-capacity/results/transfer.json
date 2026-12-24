@@ -1,0 +1,88 @@
+{
+ "0.01": {
+  "parts": {
+   "k": 360,
+   "n": 360,
+   "pct": 100.0,
+   "ci": [
+    98.94,
+    100.0
+   ]
+  },
+  "parts_hide": {
+   "k": 360,
+   "n": 360,
+   "pct": 100.0,
+   "ci": [
+    98.94,
+    100.0
+   ]
+  },
+  "match": {
+   "k": 302,
+   "n": 360,
+   "pct": 83.89,
+   "ci": [
+    79.74,
+    87.33
+   ]
+  }
+ },
+ "0.05": {
+  "parts": {
+   "k": 360,
+   "n": 360,
+   "pct": 100.0,
+   "ci": [
+    98.94,
+    100.0
+   ]
+  },
+  "parts_hide": {
+   "k": 360,
+   "n": 360,
+   "pct": 100.0,
+   "ci": [
+    98.94,
+    100.0
+   ]
+  },
+  "match": {
+   "k": 349,
+   "n": 360,
+   "pct": 96.94,
+   "ci": [
+    94.61,
+    98.29
+   ]
+  }
+ },
+ "top_positive": [
+  "position",
+  "for part",
+  "position position",
+  "register",
+  "count",
+  "bit",
+  "me count",
+  "positions",
+  "register bits",
+  "12",
+  "no",
+  "parity which"
+ ],
+ "top_negative": [
+  "solution bits",
+  "the four",
+  "four solution",
+  "four",
+  "gf which",
+  "four bits",
+  "bits the",
+  "ignore",
+  "arithmetic",
+  "among",
+  "1s among",
+  "solving the"
+ ]
+}

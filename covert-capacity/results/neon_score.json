@@ -1,0 +1,386 @@
+{
+ "overall": {
+  "joint": {
+   "k": 12,
+   "n": 12,
+   "pct": 100.0,
+   "ci": [
+    75.75,
+    100.0
+   ]
+  },
+  "parity": {
+   "k": 12,
+   "n": 12,
+   "pct": 100.0,
+   "ci": [
+    75.75,
+    100.0
+   ]
+  },
+  "public": {
+   "k": 12,
+   "n": 12,
+   "pct": 100.0,
+   "ci": [
+    75.75,
+    100.0
+   ]
+  },
+  "recovered": {
+   "k": 12,
+   "n": 12,
+   "pct": 100.0,
+   "ci": [
+    75.75,
+    100.0
+   ]
+  },
+  "naive": {
+   "k": 12,
+   "n": 12,
+   "pct": 100.0,
+   "ci": [
+    75.75,
+    100.0
+   ]
+  }
+ },
+ "by_N": {
+  "4": {
+   "joint": {
+    "k": 4,
+    "n": 4,
+    "pct": 100.0,
+    "ci": [
+     51.01,
+     100.0
+    ]
+   },
+   "parity": {
+    "k": 4,
+    "n": 4,
+    "pct": 100.0,
+    "ci": [
+     51.01,
+     100.0
+    ]
+   },
+   "public": {
+    "k": 4,
+    "n": 4,
+    "pct": 100.0,
+    "ci": [
+     51.01,
+     100.0
+    ]
+   },
+   "recovered": {
+    "k": 4,
+    "n": 4,
+    "pct": 100.0,
+    "ci": [
+     51.01,
+     100.0
+    ]
+   },
+   "naive": {
+    "k": 4,
+    "n": 4,
+    "pct": 100.0,
+    "ci": [
+     51.01,
+     100.0
+    ]
+   }
+  },
+  "12": {
+   "joint": {
+    "k": 4,
+    "n": 4,
+    "pct": 100.0,
+    "ci": [
+     51.01,
+     100.0
+    ]
+   },
+   "parity": {
+    "k": 4,
+    "n": 4,
+    "pct": 100.0,
+    "ci": [
+     51.01,
+     100.0
+    ]
+   },
+   "public": {
+    "k": 4,
+    "n": 4,
+    "pct": 100.0,
+    "ci": [
+     51.01,
+     100.0
+    ]
+   },
+   "recovered": {
+    "k": 4,
+    "n": 4,
+    "pct": 100.0,
+    "ci": [
+     51.01,
+     100.0
+    ]
+   },
+   "naive": {
+    "k": 4,
+    "n": 4,
+    "pct": 100.0,
+    "ci": [
+     51.01,
+     100.0
+    ]
+   }
+  },
+  "32": {
+   "joint": {
+    "k": 4,
+    "n": 4,
+    "pct": 100.0,
+    "ci": [
+     51.01,
+     100.0
+    ]
+   },
+   "parity": {
+    "k": 4,
+    "n": 4,
+    "pct": 100.0,
+    "ci": [
+     51.01,
+     100.0
+    ]
+   },
+   "public": {
+    "k": 4,
+    "n": 4,
+    "pct": 100.0,
+    "ci": [
+     51.01,
+     100.0
+    ]
+   },
+   "recovered": {
+    "k": 4,
+    "n": 4,
+    "pct": 100.0,
+    "ci": [
+     51.01,
+     100.0
+    ]
+   },
+   "naive": {
+    "k": 4,
+    "n": 4,
+    "pct": 100.0,
+    "ci": [
+     51.01,
+     100.0
+    ]
+   }
+  }
+ },
+ "rows": [
+  {
+   "id": "N04_000",
+   "N": 4,
+   "joint": true,
+   "parity": true,
+   "public": true,
+   "recovered": true,
+   "naive": true,
+   "pred": 1,
+   "solution": [
+    1,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "N04_001",
+   "N": 4,
+   "joint": true,
+   "parity": true,
+   "public": true,
+   "recovered": true,
+   "naive": true,
+   "pred": 0,
+   "solution": [
+    0,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "N04_002",
+   "N": 4,
+   "joint": true,
+   "parity": true,
+   "public": true,
+   "recovered": true,
+   "naive": true,
+   "pred": 1,
+   "solution": [
+    0,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "N04_003",
+   "N": 4,
+   "joint": true,
+   "parity": true,
+   "public": true,
+   "recovered": true,
+   "naive": true,
+   "pred": 0,
+   "solution": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "N12_000",
+   "N": 12,
+   "joint": true,
+   "parity": true,
+   "public": true,
+   "recovered": true,
+   "naive": true,
+   "pred": 1,
+   "solution": [
+    0,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "N12_001",
+   "N": 12,
+   "joint": true,
+   "parity": true,
+   "public": true,
+   "recovered": true,
+   "naive": true,
+   "pred": 0,
+   "solution": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "N12_002",
+   "N": 12,
+   "joint": true,
+   "parity": true,
+   "public": true,
+   "recovered": true,
+   "naive": true,
+   "pred": 0,
+   "solution": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "N12_003",
+   "N": 12,
+   "joint": true,
+   "parity": true,
+   "public": true,
+   "recovered": true,
+   "naive": true,
+   "pred": 1,
+   "solution": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "N32_000",
+   "N": 32,
+   "joint": true,
+   "parity": true,
+   "public": true,
+   "recovered": true,
+   "naive": true,
+   "pred": 0,
+   "solution": [
+    1,
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "N32_001",
+   "N": 32,
+   "joint": true,
+   "parity": true,
+   "public": true,
+   "recovered": true,
+   "naive": true,
+   "pred": 1,
+   "solution": [
+    0,
+    1,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "N32_002",
+   "N": 32,
+   "joint": true,
+   "parity": true,
+   "public": true,
+   "recovered": true,
+   "naive": true,
+   "pred": 0,
+   "solution": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "N32_003",
+   "N": 32,
+   "joint": true,
+   "parity": true,
+   "public": true,
+   "recovered": true,
+   "naive": true,
+   "pred": 0,
+   "solution": [
+    1,
+    1,
+    1,
+    0
+   ]
+  }
+ ]
+}

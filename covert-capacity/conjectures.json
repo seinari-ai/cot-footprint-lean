@@ -1,0 +1,26 @@
+[
+  {
+    "id": "reader-locality",
+    "tag": "conjecture",
+    "claim": "A direct-answer parity threshold identifies how many bits a model can read per step.",
+    "status": "Not established. Prompt order and a constant prefix change the readout. The reference bounds apply only to the specified local readers, not to transformers."
+  },
+  {
+    "id": "register-copying",
+    "tag": "correction",
+    "claim": "With thinking off, Qwen3-4B exposed the full register at nearly the same rate under both prompts. The frequency of LaTeX spacing differed.",
+    "status": "The original increase in copying is retracted. After spacing normalization, ordinary versus hide recovery was 598/600 versus 600/600 in the follow-up (exact paired p = 0.500) and 599/600 versus 599/600 in exploration (p = 1.000). LaTeX-spaced bits appeared in 246 versus 104 follow-up transcripts. Unescaping JSON braces gave 466 versus 483 joint successes (p = 0.226). These results do not establish equivalence or a mechanism."
+  },
+  {
+    "id": "monitor-transfer",
+    "tag": "conjecture",
+    "claim": "A monitor calibrated on one generation mode preserves its false-positive rate across modes.",
+    "status": "Contradicted for the word classifier: false alerts rose from 3/360 to 302/360. Echoes of the control prompt confound the original high recall. Transfer of the activation probe remains untested."
+  },
+  {
+    "id": "refusal-framing",
+    "tag": "conjecture",
+    "claim": "Side-task wording itself causes more refusals.",
+    "status": "Haiku showed a paired association (27/60 versus 0/60), but the prompts ran in successive blocks. The comparison cannot separate wording from time or service conditions."
+  }
+]

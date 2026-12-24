@@ -4,6 +4,11 @@ How much information must a transcript reveal about the input to a computation? 
 
 For example, take seven uniform bits and a reader that can inspect three bits at a time. Writing the running parity after each of the first two chunks leaks two bits. An adaptive reader can make one transcript occur on **48 of 128** inputs, rather than the 32 one might expect from this construction. That reader still leaks about 2.41 bits on average. The distinction between the size of a single transcript class and the entropy of the whole transcript matters.
 
+## Write-up and companion experiments
+
+- **[WRITEUP.md](WRITEUP.md)** — Full exposition of the machine-checked $k$-local chain-of-thought footprint laws (Theorems 1–5), small-case exact DP and branch-and-bound checks, open rounding questions, and relation to prior work.
+- **[covert-capacity/REPORT.md](covert-capacity/REPORT.md)** — Companion evaluation centered on **Qwen3-4B** as the primary open-weight experiment (with Qwen3-0.6B/1.7B scaling) plus hosted sanity checks on **Claude Haiku** and **Gemini 4 Neon High**, testing whether models solve a public linear system and covert parity without exposing the register; includes pre-registration, independent audit, post-audit reanalysis, scripts, and compact summaries ([covert-capacity/](covert-capacity/README.md)).
+
 ## Results
 
 Write `M = ⌈N/k⌉ − 1` for positive `N, k`. The input is uniform; an independent private seed has `r` uniform bits. Correctness is required for every input and seed. The monitor sees the transcript, not the read sets, seed or answer. Bounds below are in bits; the formalization uses natural logarithms, so one bit is `Real.log 2`.
@@ -91,8 +96,10 @@ For pruning, a free coordinate is one whose flip preserves the current set. Cond
 ## License
 
 - **Code, Lean 4 proofs, verification scripts and build configuration** ([LICENSE](LICENSE)): Apache License, Version 2.0.
-- **Documentation and prose** (`README.md`, `AXIOMS.md`, other `*.md` notes) ([LICENSE-DOCS](LICENSE-DOCS)): Creative Commons Attribution 4.0 International (CC BY 4.0).
+- **Documentation and prose** (`README.md`, `WRITEUP.md`, `AXIOMS.md`, `covert-capacity/*.md`, and other `*.md` notes) ([LICENSE-DOCS](LICENSE-DOCS)): Creative Commons Attribution 4.0 International (CC BY 4.0).
 
 ---
 
-Copyright (c) 2026 Seinari. Author: Talya Klinger.
+*Prepared by Seinari's AI-assisted research group (Talya and Sara).*
+
+Copyright (c) 2026 Seinari Research. Authors: Talya and Sara.
